@@ -5,21 +5,21 @@ import { HiOutlineLightBulb, HiOutlineAdjustmentsHorizontal, HiOutlineCheckCircl
 const aboutSections = [
   {
     icon: HiOutlineLightBulb,
-    title: 'Intelligent Writing Assistance',
-    description: 'Our AI writing tool is designed to empower you with exceptional writing capabilities, making the writing process...',
+    title: 'Intelligent Coding Assistance',
+    description: 'Our AI coding tool is designed to empower you with exceptional coding capabilities, making the coding process...',
     hasLearnMore: true,
     gradient: 'from-primary/20 via-purple-500/10 to-transparent',
   },
   {
     icon: HiOutlineAdjustmentsHorizontal,
-    title: 'Empowering Writing Excellence',
-    description: 'Our AI writing tool is designed to empower you with exceptional writing capabilities, making the writing process...',
+    title: 'Empowering Building Excellence',
+    description: 'Our AI coding tool is designed to empower you with exceptional coding capabilities, making the coding process...',
     gradient: 'from-purple-500/20 via-primary/10 to-transparent',
   },
   {
     icon: HiOutlineCheckCircle,
-    title: 'Grammar and Spell Check',
-    description: 'Our AI writing tool is designed to empower you with exceptional writing capabilities.',
+    title: 'Empowering Building Excellence',
+    description: 'Our AI coding tool is designed to empower you with exceptional coding capabilities, making the coding process...',
     gradient: 'from-pink-500/20 via-purple-500/10 to-transparent',
   },
 ];
@@ -43,7 +43,7 @@ const About = () => {
           <div className="flex justify-center mb-4">
             <div className="section-badge">
               <HiSparkles className="w-4 h-4" />
-              <span>AI-Powered Writing Tool</span>
+              <span>GetBusyHub (GBH)</span>
             </div>
           </div>
         </motion.div>

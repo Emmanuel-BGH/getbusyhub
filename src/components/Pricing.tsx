@@ -95,8 +95,8 @@ const Pricing = () => {
             Our Pricing Plan
           </h2>
           <p className="text-muted-foreground">
-            Our AI writing tool is designed to empower you with exceptional
-            writing capabilities, making the writing process more efficient,
+            Our AI coding tool is designed to empower you with exceptional
+            coding capabilities, making the coding process more efficient,
             accurate, and enjoyable.
           </p>
         </motion.div>

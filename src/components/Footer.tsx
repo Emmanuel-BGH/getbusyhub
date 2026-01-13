@@ -47,7 +47,7 @@ const Footer = () => {
               <span className="text-xl font-bold text-foreground">AI Tool</span>
             </Link>
             <p className="text-muted-foreground mb-6 max-w-sm">
-              Our AI writing tool is designed to empower you with exceptional writing capabilities.
+              Our AI coding tool is designed to empower you with exceptional coding capabilities.
             </p>
 
             {/* Social Links */}

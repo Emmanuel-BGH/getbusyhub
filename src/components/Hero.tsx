@@ -20,7 +20,7 @@ const Hero = () => {
           >
             <div className="section-badge">
               <HiSparkles className="w-4 h-4" />
-              <span>Your Ultimate Creative Companion!</span>
+              <span>GetBusyHub (GBH)</span>
             </div>
           </motion.div>
 
@@ -31,9 +31,8 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6"
           >
-            Elevate Your Content with Our
-            <br />
-            <span className="gradient-text">AI-Powered Writing Tool</span>
+            Where AI meets Innovation <br />
+            And Innovation meets Impact
           </motion.h1>
 
           {/* Description */}
@@ -43,8 +42,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10"
           >
-            Highly customizable Tailwind CSS template for AI - Tool, Startup, Software, App and Product Sites. 
-            Comes with everything you need - pages, features, sections, components and more that you can easily customize.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, voluptatum cupiditate recusandae impedit debitis laboriosam est esse. Quo optio nostrum blanditiis iure, recusandae itaque. Illum at neque laboriosam corporis facere?
           </motion.p>
 
           {/* CTA Button */}

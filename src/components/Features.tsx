@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion';
 import { HiSparkles } from 'react-icons/hi2';
-import { 
-  HiOutlineLightBulb, 
-  HiOutlineCheckCircle, 
-  HiOutlineShieldCheck, 
+import {
+  HiOutlineLightBulb,
+  HiOutlineCheckCircle,
+  HiOutlineShieldCheck,
   HiOutlineMicrophone,
   HiOutlineAdjustmentsHorizontal,
   HiOutlineDocumentText
@@ -87,9 +87,7 @@ const Features = () => {
             Key Features of Our Tool
           </h2>
           <p className="text-muted-foreground">
-            Our AI writing tool is designed to empower you with exceptional
-            writing capabilities, making the writing process more efficient,
-            accurate, and enjoyable.
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores possimus atque nemo natus repudiandae neque tempore culpa, suscipit maxime sint officiis? Iure rerum optio magni molestiae iste qui quia eaque!
           </p>
         </motion.div>
 

@@ -23,16 +23,12 @@ const Navbar = () => {
       transition={{ duration: 0.5 }}
       className="fixed top-0 left-0 right-0 z-50 py-4"
     >
-      <div className="container mx-auto px-4">
+      <div className="bg-background fixed top-0 w-full py-5 px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center">
-              <div className="w-2 h-2 rounded-full bg-primary" />
-              <div className="w-2 h-2 rounded-full bg-primary mx-0.5" />
-              <div className="w-2 h-2 rounded-full bg-primary" />
-            </div>
-            <span className="text-xl font-bold text-foreground">AI Tool</span>
+            <img src="/NewLogo.png" alt="" className='w-10 h-10 object-cover bg-primary/20 rounded-md' />
+            <span className="text-xl font-bold text-foreground">Tech Hub</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -41,11 +37,10 @@ const Navbar = () => {
               <Link
                 key={link.name}
                 to={link.path}
-                className={`px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-secondary/50 flex items-center gap-1 ${
-                  location.pathname === link.path
-                    ? 'bg-secondary text-foreground'
-                    : 'text-muted-foreground hover:text-foreground'
-                }`}
+                className={`px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-secondary/50 flex items-center gap-1 ${location.pathname === link.path
+                  ? 'bg-secondary text-foreground'
+                  : 'text-muted-foreground hover:text-foreground'
+                  }`}
               >
                 {link.name}
                 {link.hasDropdown && <HiChevronDown className="w-4 h-4" />}

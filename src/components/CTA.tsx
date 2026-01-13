@@ -32,8 +32,8 @@ const CTA = () => {
 
           {/* Description */}
           <p className="text-muted-foreground max-w-xl mx-auto mb-10">
-            Our AI writing tool is designed to empower you with exceptional
-            writing capabilities, making the writing process more efficient,
+            Our AI coding tool is designed to empower you with exceptional
+            coding capabilities, making the coding process more efficient,
             accurate, and enjoyable.
           </p>
 

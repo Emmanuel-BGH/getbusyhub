@@ -13,7 +13,7 @@ const blogPosts = [
   {
     image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80',
     categories: ['Development', 'Security'],
-    title: 'How AI Writing Tools Empower Writers to Speed up there Writing',
+    title: 'How AI coding Tools Empower coders to Speed up there coding',
     excerpt: 'Lorem ipsum dolor sit amet, consectetur adipisc elit sed do eiusmod tempor incididunt ut labore et dolore magna oliumosd aliqua...',
     author: 'Hendary Jonson',
     date: '12 Feb, 2025',
@@ -77,8 +77,8 @@ const Blog = () => {
             Latest Blogs & News
           </h2>
           <p className="text-muted-foreground">
-            Our AI writing tool is designed to empower you with exceptional
-            writing capabilities, making the writing process more efficient,
+            Our AI coding tool is designed to empower you with exceptional
+            coding capabilities, making the coding process more efficient,
             accurate, and enjoyable.
           </p>
         </motion.div>
