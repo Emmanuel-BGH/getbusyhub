@@ -1,8 +1,8 @@
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
-import Features from '@/components/Features';
+import Services from '@/components/Features';
 import About from '@/components/About';
-import Pricing from '@/components/Pricing';
+// import Pricing from '@/components/Pricing';
 import Testimonials from '@/components/Testimonials';
 import Clients from '@/components/Clients';
 import Contact from '@/components/Contact';
@@ -16,9 +16,9 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       <Hero />
-      <Features />
+      <Services />
       <About />
-      <Pricing />
+      {/* <Pricing /> */}
       <Testimonials />
       <Clients />
       <Contact />
