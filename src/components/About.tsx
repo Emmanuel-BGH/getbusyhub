@@ -1,25 +1,32 @@
 import { motion } from 'framer-motion';
 import { HiSparkles, HiArrowRight } from 'react-icons/hi2';
-import { HiOutlineLightBulb, HiOutlineAdjustmentsHorizontal, HiOutlineCheckCircle } from 'react-icons/hi2';
+import { HiOutlineLightBulb } from 'react-icons/hi2';
+import { CheckCircle, Handshake, Zap } from 'lucide-react'
 
 const aboutSections = [
   {
     icon: HiOutlineLightBulb,
-    title: 'Intelligent Coding Assistance',
-    description: 'Our AI coding tool is designed to empower you with exceptional coding capabilities, making the coding process...',
-    hasLearnMore: true,
+    title: 'Innovation with Purpose',
+    description: 'We don’t use technology for hype — every solution is built to solve real business problems.',
+    hasLearnMore: false,
     gradient: 'from-primary/20 via-purple-500/10 to-transparent',
   },
   {
-    icon: HiOutlineAdjustmentsHorizontal,
-    title: 'Empowering Building Excellence',
-    description: 'Our AI coding tool is designed to empower you with exceptional coding capabilities, making the coding process...',
+    icon: CheckCircle,
+    title: 'Quality Engineering',
+    description: 'Clean, secure, and scalable code is non-negotiable in everything we build.',
     gradient: 'from-purple-500/20 via-primary/10 to-transparent',
   },
   {
-    icon: HiOutlineCheckCircle,
-    title: 'Empowering Building Excellence',
-    description: 'Our AI coding tool is designed to empower you with exceptional coding capabilities, making the coding process...',
+    icon: Handshake,
+    title: 'Client-First Mindset',
+    description: 'We listen, collaborate, and build solutions aligned with your business goals.',
+    gradient: 'from-pink-500/20 via-purple-500/10 to-transparent',
+  },
+  {
+    icon: Zap,
+    title: 'Speed & Scalability',
+    description: 'We move fast without breaking things, delivering solutions that scale as you grow.',
     gradient: 'from-pink-500/20 via-purple-500/10 to-transparent',
   },
 ];
@@ -46,6 +53,9 @@ const About = () => {
               <span>GetBusyHub (GBH)</span>
             </div>
           </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+            Our Core Values
+          </h2>
         </motion.div>
 
         {/* About Cards */}

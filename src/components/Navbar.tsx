@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', path: '/' },
-  { name: 'Features', path: '/#features' },
+  { name: 'Features', path: '/features' },
   { name: 'Pricing', path: '/#pricing' },
   { name: 'Pages', path: '#', hasDropdown: true },
   { name: 'Support', path: '/#contact' },

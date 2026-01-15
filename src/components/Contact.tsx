@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { HiSparkles } from 'react-icons/hi2';
 import { Button } from '@/components/ui/button';
+import { User, Mail } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -48,22 +49,28 @@ const Contact = () => {
               <label className="block text-sm font-medium text-foreground mb-2">
                 Name
               </label>
-              <input
-                type="text"
-                placeholder="Enter your name"
-                className="custom-input"
-              />
+              <div className="flex items-center justify-between custom-input cursor-pointer">
+                <User />
+                <input
+                  type="text"
+                  placeholder="Enter your name"
+                  className="w-full px-4 rounded-xl bg-transparent text-foreground placeholder:text-muted-foreground focus:outline-none "
+                />
+              </div>
             </div>
 
             <div>
               <label className="block text-sm font-medium text-foreground mb-2">
                 Email
               </label>
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="custom-input"
-              />
+              <div className="flex items-center justify-between custom-input cursor-pointer">
+                <Mail />
+                <input
+                  type="email"
+                  placeholder="Enter your email"
+                  className="w-full px-4 rounded-xl bg-transparent text-foreground placeholder:text-muted-foreground focus:outline-none "
+                />
+              </div>
             </div>
 
             <div>

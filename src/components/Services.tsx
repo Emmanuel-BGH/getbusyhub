@@ -1,44 +1,37 @@
 import { motion } from 'framer-motion';
 import { HiSparkles } from 'react-icons/hi2';
-import {
-  HiOutlineLightBulb,
-  HiOutlineCheckCircle,
-  HiOutlineShieldCheck,
-  HiOutlineMicrophone,
-  HiOutlineAdjustmentsHorizontal,
-  HiOutlineDocumentText
-} from 'react-icons/hi2';
+import { Bot, Code, Palette, Plug, Smartphone, TrendingUp } from 'lucide-react';
 
 const features = [
   {
-    icon: HiOutlineLightBulb,
-    title: 'Intelligent Writing Assistance',
-    description: 'Our AI writing tool analyzes your content, suggests improvements,',
+    icon: Code,
+    title: 'Web Developments',
+    description: 'Scalable, high-performance websites and web applications.',
   },
   {
-    icon: HiOutlineCheckCircle,
-    title: 'Grammar and Spell Check',
-    description: 'Say goodbye to embarrassing typos and grammar mistakes',
+    icon: Palette,
+    title: 'UI / UX Design',
+    description: 'User-centered designs that convert and delight users.',
   },
   {
-    icon: HiOutlineShieldCheck,
-    title: 'Plagiarism Detection',
-    description: 'Originality is key, and our AI writing tool helps you maintain it',
+    icon: Smartphone,
+    title: 'Mobile Development',
+    description: 'Cross-platform mobile apps built for speed and scale.',
   },
   {
-    icon: HiOutlineMicrophone,
-    title: 'Voice to Text Conversion',
-    description: 'Transform your spoken words into written text easily & effortlessly',
+    icon: Bot,
+    title: 'AI Automation',
+    description: 'Automate workflows and unlock smarter business processes.',
   },
   {
-    icon: HiOutlineAdjustmentsHorizontal,
-    title: 'Style and Tone Adaptation',
-    description: 'Whether you need a professional, or positive tone it has everyone',
+    icon: Plug,
+    title: 'API & Integrations',
+    description: 'Seamlessly connect systems, tools, and APIs to create one unified workflow.',
   },
   {
-    icon: HiOutlineDocumentText,
-    title: 'Content Generation',
-    description: 'Need inspiration or assistance with generating content?',
+    icon: TrendingUp,
+    title: 'Maintainance and Scaling',
+    description: 'Keep your systems secure, optimized, and ready to scale as your business grows.',
   },
 ];
 
@@ -61,7 +54,7 @@ const itemVariants = {
   },
 };
 
-const Features = () => {
+const Services = () => {
   return (
     <section id="features" className="py-24 relative overflow-hidden">
       {/* Background Effects */}
@@ -80,11 +73,11 @@ const Features = () => {
           <div className="flex justify-center mb-4">
             <div className="section-badge">
               <HiSparkles className="w-4 h-4" />
-              <span>Some of Main Features</span>
+              <span>Some of Our Services</span>
             </div>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Key Features of Our Tool
+            Our Services
           </h2>
           <p className="text-muted-foreground">
             Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores possimus atque nemo natus repudiandae neque tempore culpa, suscipit maxime sint officiis? Iure rerum optio magni molestiae iste qui quia eaque!
@@ -122,4 +115,4 @@ const Features = () => {
   );
 };
 
-export default Features;
+export default Services;
