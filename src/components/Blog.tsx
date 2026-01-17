@@ -1,8 +1,12 @@
 import { motion } from 'framer-motion';
 import { HiSparkles } from 'react-icons/hi2';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 
 const blogPosts = [
   {
+    id: 1,
+    slug: 'revolution-in-content-creation',
     image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80',
     categories: ['Design', 'Engineering'],
     title: 'Revolution in Content Creation and Communication',
@@ -11,6 +15,8 @@ const blogPosts = [
     date: '25 Mar, 2025',
   },
   {
+    id: 2,
+    slug: 'ai-coding-tools-empower-coders',
     image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80',
     categories: ['Development', 'Security'],
     title: 'How AI coding Tools Empower coders to Speed up there coding',
@@ -19,6 +25,8 @@ const blogPosts = [
     date: '12 Feb, 2025',
   },
   {
+    id: 3,
+    slug: 'future-of-software-development',
     image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80',
     categories: ['Products', 'Blog and articles'],
     title: 'Revolution in Content Creation and Communication',
@@ -97,44 +105,59 @@ const Blog = () => {
               variants={itemVariants}
               className="blog-card group cursor-pointer"
             >
-              {/* Image */}
-              <div className="relative h-48 overflow-hidden">
-                <img
-                  src={post.image}
-                  alt={post.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
-                {/* Categories */}
-                <div className="absolute bottom-4 left-4 flex gap-2">
-                  {post.categories.map((cat, idx) => (
-                    <span
-                      key={idx}
-                      className="px-3 py-1 bg-primary/80 text-primary-foreground text-xs rounded-full"
-                    >
-                      {cat}
-                    </span>
-                  ))}
+              <Link to={`/blog/${post.slug}`}>
+                {/* Image */}
+                <div className="relative h-48 overflow-hidden">
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                  />
+                  {/* Categories */}
+                  <div className="absolute bottom-4 left-4 flex gap-2">
+                    {post.categories.map((cat, idx) => (
+                      <span
+                        key={idx}
+                        className="px-3 py-1 bg-primary/80 text-primary-foreground text-xs rounded-full"
+                      >
+                        {cat}
+                      </span>
+                    ))}
+                  </div>
                 </div>
-              </div>
 
-              {/* Content */}
-              <div className="p-6">
-                <h3 className="text-lg font-semibold text-foreground mb-3 group-hover:text-primary transition-colors line-clamp-2">
-                  {post.title}
-                </h3>
-                <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
-                  {post.excerpt}
-                </p>
+                {/* Content */}
+                <div className="p-6">
+                  <h3 className="text-lg font-semibold text-foreground mb-3 group-hover:text-primary transition-colors line-clamp-2">
+                    {post.title}
+                  </h3>
+                  <p className="text-muted-foreground text-sm mb-4 line-clamp-3">
+                    {post.excerpt}
+                  </p>
 
-                {/* Author Info */}
-                <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                  <span>{post.author}</span>
-                  <span className="w-1 h-1 rounded-full bg-muted-foreground" />
-                  <span>{post.date}</span>
+                  {/* Author Info */}
+                  <div className="flex items-center gap-3 text-sm text-muted-foreground">
+                    <span>{post.author}</span>
+                    <span className="w-1 h-1 rounded-full bg-muted-foreground" />
+                    <span>{post.date}</span>
+                  </div>
                 </div>
-              </div>
+              </Link>
             </motion.article>
           ))}
+
+          {/* View All Button */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mt-12"
+          >
+            <Link to="/blog" className="btn-primary inline-flex items-center gap-2">
+              View All Posts
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </motion.div>
         </motion.div>
       </div>
     </section>

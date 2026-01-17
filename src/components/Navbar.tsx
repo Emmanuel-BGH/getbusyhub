@@ -1,20 +1,36 @@
 import { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiOutlineMenuAlt3, HiX, HiChevronDown } from 'react-icons/hi';
 import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', path: '/' },
-  { name: 'Features', path: '/features' },
-  { name: 'Pricing', path: '/#pricing' },
+  { name: 'Features', path: '#features' },
+  // { name: 'Pricing', path: '#pricing' },
   { name: 'Pages', path: '#', hasDropdown: true },
-  { name: 'Support', path: '/#contact' },
+  { name: 'Support', path: '#contact' },
 ];
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const location = useLocation();
+  const navigate = useNavigate();
+
+
+  const handleNavClick = (link) => {
+    if (link.path.startsWith('#')) {
+      const id = link.path.replace('#', '');
+      const element = document.getElementById(id);
+
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    } else {
+      navigate(link.path);
+    }
+  };
+
 
   return (
     <motion.nav
@@ -34,9 +50,9 @@ const Navbar = () => {
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => (
-              <Link
+              <button
                 key={link.name}
-                to={link.path}
+                onClick={() => handleNavClick(link)}
                 className={`px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-secondary/50 flex items-center gap-1 ${location.pathname === link.path
                   ? 'bg-secondary text-foreground'
                   : 'text-muted-foreground hover:text-foreground'
@@ -44,7 +60,7 @@ const Navbar = () => {
               >
                 {link.name}
                 {link.hasDropdown && <HiChevronDown className="w-4 h-4" />}
-              </Link>
+              </button>
             ))}
           </div>
 

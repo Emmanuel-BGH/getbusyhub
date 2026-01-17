@@ -39,12 +39,8 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-2">
             <Link to="/" className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center">
-                <div className="w-2 h-2 rounded-full bg-primary" />
-                <div className="w-2 h-2 rounded-full bg-primary mx-0.5" />
-                <div className="w-2 h-2 rounded-full bg-primary" />
-              </div>
-              <span className="text-xl font-bold text-foreground">AI Tool</span>
+              <img src="/NewLogo.png" alt="" className='w-10 h-10 object-cover bg-primary/20 rounded-md' />
+              <span className="text-xl font-bold text-foreground">Tech Hub</span>
             </Link>
             <p className="text-muted-foreground mb-6 max-w-sm">
               Our AI coding tool is designed to empower you with exceptional coding capabilities.
