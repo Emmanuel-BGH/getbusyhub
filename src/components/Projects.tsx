@@ -1,8 +1,6 @@
 import { motion } from "framer-motion";
 import { HiSparkles } from "react-icons/hi2";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { projects } from "@/data/projectData";
 
 const containerVariants = {
@@ -76,7 +74,7 @@ const Projects = () => {
                 {/* Image */}
                 <div className="relative h-48 overflow-hidden">
                   <img
-                    src={project.image}
+                    src={project.thumbnail}
                     alt={project.title}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                   />

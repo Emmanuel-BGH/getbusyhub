@@ -29,7 +29,7 @@ const ProjectDetails = () => {
     );
   }
 
-  // ✅ Related projects (same category, exclude current)
+  // Related projects (same category, exclude current)
   const relatedProjects = projects
     .filter(
       (p) =>
@@ -46,24 +46,36 @@ const ProjectDetails = () => {
         <div className="container mx-auto px-8 lg:px-10">
           {/* Back Button */}
           <Link
-            to="/projects"
+            to="/"
             className="inline-flex items-center gap-2 text-sm text-primary hover:underline"
           >
             <ArrowLeft className="w-4 h-4" />
             Back to Projects
           </Link>
 
-          {/* Featured Image */}
+          {/* Project Media (Video preferred, fallback to image) */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="relative my-8 rounded-2xl overflow-hidden"
+            className="relative my-8 rounded-2xl overflow-hidden bg-black"
           >
-            <img
-              src={project.image}
-              alt={project.title}
-              className="w-full h-64 lg:h-[350px] object-cover"
-            />
+            {project.video ? (
+              <video
+                src={project.video}
+                controls={false}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-64 lg:h-[400px] object-cover"
+              />
+            ) : (
+              <img
+                src={project.thumbnail}
+                alt={project.title}
+                className="w-full h-64 lg:h-[400px] object-cover"
+              />
+            )}
           </motion.div>
 
           {/* Meta */}
@@ -97,11 +109,38 @@ const ProjectDetails = () => {
             <p>{project.description}</p>
 
             <p>
-              This project focused on delivering a clean, scalable,
-              and user-friendly solution while maintaining performance
-              and modern design standards.
+              This project focused on delivering a clean,
+              scalable, and user-friendly solution while
+              maintaining strong performance and modern
+              design standards.
             </p>
           </motion.div>
+
+          {/* Highlights */}
+          <div className="mt-10 grid md:grid-cols-2 gap-6">
+            <div>
+              <h3 className="font-semibold text-lg mb-2">
+                Key Features
+              </h3>
+              <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                <li>Responsive layout across devices</li>
+                <li>Reusable component architecture</li>
+                <li>Smooth animations and transitions</li>
+                <li>Optimized UI performance</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="font-semibold text-lg mb-2">
+                My Role
+              </h3>
+              <p className="text-muted-foreground">
+                I handled the UI implementation, component
+                structure, responsiveness, and overall
+                user experience of the project.
+              </p>
+            </div>
+          </div>
 
           {/* External Link */}
           {project.link && (
@@ -145,11 +184,11 @@ const ProjectDetails = () => {
                       to={`/projects/${item.slug}`}
                       className="block"
                     >
-                      <div className="card-destination bg-background overflow-hidden">
-                        {/* Image */}
+                      <div className="bg-background rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        {/* Thumbnail */}
                         <div className="relative overflow-hidden">
                           <img
-                            src={item.image}
+                            src={item.thumbnail}
                             alt={item.title}
                             className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
                           />
