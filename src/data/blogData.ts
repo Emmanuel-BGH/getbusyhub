@@ -14,7 +14,7 @@ export interface BlogPost {
 export const blogCategories = [
   { id: "all", name: "All Posts" },
   { id: "content-creation", name: "Content Creation" },
-  { id: "ai", name: "AI" },
+  { id: "machine-intelligence", name: "Machine Intelligence" },
   { id: "web-development", name: "Web Development" },
 ];
 
@@ -38,13 +38,13 @@ export const blogPosts: BlogPost[] = [
     slug: "ai-coding-tools-empower-coders",
     image:
       "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80",
-    categories: ["AI", "Development"],
+    categories: ["Machine Intelligence", "Development"],
     title: "How AI Coding Tools Empower Coders",
     excerpt:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...",
     author: "Hendary Jonson",
     date: "12 Feb, 2025",
-    categoryId: "ai",
+    categoryId: "machine-intelligence",
     featured: true,
   },
   {
@@ -80,13 +80,13 @@ export const blogPosts: BlogPost[] = [
     slug: "ai-coding-tools-empower-coders",
     image:
       "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80",
-    categories: ["AI"],
+    categories: ["Machine Intelligence", "Development"],
     title: "How AI Coding Tools Empower Developers",
     excerpt:
       "Lorem ipsum dolor sit amet, consectetur adipisc elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...",
     author: "Hendary Jonson",
     date: "12 Feb, 2025",
-    categoryId: "ai",
+    categoryId: "machine-intelligence",
     featured: false,
   },
   {

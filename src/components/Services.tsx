@@ -56,7 +56,7 @@ const itemVariants = {
 
 const Services = () => {
   return (
-    <section id="features" className="py-24 relative overflow-hidden">
+    <section id="services" className="py-24 relative overflow-hidden">
       {/* Background Effects */}
       <div className="absolute top-1/2 left-0 w-[400px] h-[400px] blur-gradient-purple opacity-20 -translate-x-1/2" />
       <div className="absolute bottom-0 right-0 w-[500px] h-[500px] blur-gradient-violet opacity-20 translate-x-1/3" />

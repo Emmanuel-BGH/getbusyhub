@@ -2,39 +2,8 @@ import { motion } from 'framer-motion';
 import { HiSparkles } from 'react-icons/hi2';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-
-const blogPosts = [
-  {
-    id: 1,
-    slug: 'revolution-in-content-creation',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80',
-    categories: ['Design', 'Engineering'],
-    title: 'Revolution in Content Creation and Communication',
-    excerpt: 'Lorem ipsum dolor sit amet, consectetur adipisc elit sed do eiusmod tempor incididunt ut labore et dolore magna oliumosd aliqua...',
-    author: 'Alex Demo',
-    date: '25 Mar, 2025',
-  },
-  {
-    id: 2,
-    slug: 'ai-coding-tools-empower-coders',
-    image: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80',
-    categories: ['Development', 'Security'],
-    title: 'How AI coding Tools Empower coders to Speed up there coding',
-    excerpt: 'Lorem ipsum dolor sit amet, consectetur adipisc elit sed do eiusmod tempor incididunt ut labore et dolore magna oliumosd aliqua...',
-    author: 'Hendary Jonson',
-    date: '12 Feb, 2025',
-  },
-  {
-    id: 3,
-    slug: 'future-of-software-development',
-    image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80',
-    categories: ['Products', 'Blog and articles'],
-    title: 'Revolution in Content Creation and Communication',
-    excerpt: 'Lorem ipsum dolor sit amet, consectetur adipisc elit sed do eiusmod tempor incididunt ut labore et dolore magna oliumosd aliqua...',
-    author: 'Piter Mecraow',
-    date: '10 Jan, 2025',
-  },
-];
+import { Button } from "@/components/ui/button"
+import { blogPosts } from "@/data/blogData"
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -151,12 +120,14 @@ const Blog = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center mt-12"
+            className="text-center mt-5 md:mt-10"
           >
-            <Link to="/blog" className="btn-primary inline-flex items-center gap-2">
-              View All Posts
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <Button variant="primary" size="lg">
+              <Link to="/blog" className="btn-primary inline-flex items-center gap-2">
+                View All Posts
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </Button>
           </motion.div>
         </motion.div>
       </div>

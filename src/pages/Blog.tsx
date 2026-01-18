@@ -91,13 +91,13 @@ const Blog = () => {
                     className="w-full h-[400px] object-cover rounded-2xl"
                   />
                   <div>
-                    <span className="text-primary text-sm font-medium">
+                    <span className="text-primary text-xs font-medium">
                       {featuredPost.categories.join(", ")}
                     </span>
-                    <h2 className="text-3xl font-bold mt-2">
+                    <h2 className="text-xl md:text-3xl font-bold mt-1">
                       {featuredPost.title}
                     </h2>
-                    <p className="text-muted-foreground mt-3">
+                    <p className="text-muted-foreground md:text-base text-sm mt-3">
                       {featuredPost.excerpt}
                     </p>
                   </div>

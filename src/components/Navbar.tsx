@@ -6,10 +6,10 @@ import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', path: '/' },
-  { name: 'Features', path: '#features' },
+  { name: 'Services', path: '#services' },
   // { name: 'Pricing', path: '#pricing' },
   { name: 'Pages', path: '#', hasDropdown: true },
-  { name: 'Support', path: '#contact' },
+  { name: 'Projects', path: '#projects' },
 ];
 
 const Navbar = () => {
@@ -65,16 +65,11 @@ const Navbar = () => {
           </div>
 
           {/* Auth Buttons */}
-          <div className="hidden lg:flex items-center gap-3">
-            <Button variant="ghost" className="text-muted-foreground hover:text-foreground">
-              Sign in
-            </Button>
+          <a href='#contact' className="hidden lg:flex items-center gap-3">
             <Button variant="primary" className="gap-2">
-              Sign up
-              <span className="text-lg">→</span>
+              Contact Us
             </Button>
-          </div>
-
+          </a>
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}

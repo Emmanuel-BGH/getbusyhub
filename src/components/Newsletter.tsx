@@ -23,13 +23,13 @@ const Newsletter = () => {
           </div>
 
           {/* Form */}
-          <form className="flex gap-3 w-full md:w-auto">
+          <form className="flex items-center gap-3 w-full md:w-auto">
             <input
               type="email"
               placeholder="Enter your email"
               className="custom-input flex-1 md:w-80"
             />
-            <Button variant="primary">Subscribe</Button>
+            <Button variant="primary" size='lg'>Subscribe</Button>
           </form>
         </motion.div>
       </div>
