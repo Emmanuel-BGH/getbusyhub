@@ -2,6 +2,8 @@ import { motion } from "framer-motion";
 import { HiSparkles } from "react-icons/hi2";
 import { Link } from "react-router-dom";
 import { projects } from "@/data/projectData";
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -114,12 +116,12 @@ const Projects = () => {
           viewport={{ once: true }}
           className="text-center mt-12"
         >
-          {/* <Link to="/projects">
+          <Link to="/projects">
             <Button variant="primary" size="lg" className="inline-flex gap-2">
               View All Projects
               <ArrowRight className="w-4 h-4" />
             </Button>
-          </Link> */}
+          </Link>
         </motion.div>
       </div>
     </section>

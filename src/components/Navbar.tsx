@@ -2,13 +2,13 @@ import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiOutlineMenuAlt3, HiX, HiChevronDown } from 'react-icons/hi';
+import { Phone } from "lucide-react"
 import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', path: '/' },
   { name: 'Services', path: '#services' },
   // { name: 'Pricing', path: '#pricing' },
-  { name: 'Pages', path: '#', hasDropdown: true },
   { name: 'Projects', path: '#projects' },
 ];
 
@@ -59,7 +59,6 @@ const Navbar = () => {
                   }`}
               >
                 {link.name}
-                {link.hasDropdown && <HiChevronDown className="w-4 h-4" />}
               </button>
             ))}
           </div>
@@ -67,7 +66,8 @@ const Navbar = () => {
           {/* Auth Buttons */}
           <a href='#contact' className="hidden lg:flex items-center gap-3">
             <Button variant="primary" className="gap-2">
-              Contact Us
+              <Phone className="w-5 h-5" />
+              <span>Contact Us</span>
             </Button>
           </a>
           {/* Mobile Menu Button */}
@@ -92,19 +92,18 @@ const Navbar = () => {
                 <Link
                   key={link.name}
                   to={link.path}
-                  onClick={() => setIsOpen(false)}
+                  onClick={() => handleNavClick(link)}
                   className="block py-3 px-4 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary/50 transition-all"
                 >
                   {link.name}
                 </Link>
               ))}
               <div className="mt-4 pt-4 border-t border-border/50 flex flex-col gap-2">
-                <Button variant="ghost" className="w-full justify-center">
-                  Sign in
-                </Button>
-                <Button variant="primary" className="w-full justify-center">
-                  Sign up
-                </Button>
+                <a href='#contact' className="items-center gap-3">
+                  <Button variant="primary" className="gap-2">
+                    Contact Us
+                  </Button>
+                </a>
               </div>
             </motion.div>
           )}

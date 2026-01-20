@@ -30,7 +30,7 @@ const socialLinks = [
 
 const Footer = () => {
   return (
-    <footer className="py-16 border-t border-border/30 relative overflow-hidden">
+    <footer className="py-16 mt-10 border-t border-border/90 relative overflow-hidden">
       {/* Background Effects */}
       <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] blur-gradient-purple opacity-10" />
 

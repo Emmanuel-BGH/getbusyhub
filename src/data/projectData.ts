@@ -7,18 +7,18 @@ export const projects = [
     thumbnail: "/projects/techhub.png",
     video: "/projects/techhub-demo.mp4",
     stack: ["React", "Tailwind CSS", "Framer Motion"],
-    category: "Web Development",
+    category: "Landing Page",
     link: "https://tech-hub-tan.vercel.app/",
   },
   {
     slug: "alat-signup-page",
     title: "Alat Bank Sign Up Page",
     description:
-      "A modern and responsive bank sign-up page built to simulate ALAT’s digital onboarding experience, focusing on clean UI, form structure, and smooth user flow.",
+      "A modern and responsive bank sign-up page built to simulate ALAT's digital onboarding experience, focusing on clean UI, form structure, and smooth user flow.",
     thumbnail: "/projects/alat-bank.png",
     video: "/projects/alat-signUp-page.mp4",
     stack: ["React", "JavaScript"],
-    category: "AI Automation",
+    category: "Fintech",
     link: "https://alat-zeta.vercel.app/?",
   },
   {
@@ -29,7 +29,7 @@ export const projects = [
     thumbnail: "/projects/tiketix.png",
     video: "/projects/tiketix.mp4",
     stack: ["Next.js", "Tailwind CSS", "API Integration"],
-    category: "Content Creation",
+    category: "E-commerce",
     link: "https://tiketix.vercel.app/",
   },
 ];
